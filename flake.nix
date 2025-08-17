@@ -33,7 +33,7 @@
 
 
     devShells.${system}.default = pkgs.mkShell {
-        name = "FRCS";
+        name = "FSharpReactNativeExampleShell";
         buildInputs = with pkgs; [
           commands
           dotnet-sdk_8
